@@ -1,0 +1,15 @@
+- [Home](https://github.com/hammy3502/immersive-mc/wiki)
+- Immersives
+    - [Anvil/Smithing Table](https://github.com/hammy3502/immersive-mc/wiki/Anvil-and-Smithing-Table-Immersive)
+    - [Brewing Stand](https://github.com/hammy3502/immersive-mc/wiki/Brewing-Immersive)
+    - [Chest](https://github.com/hammy3502/immersive-mc/wiki/Chest-Immersive)
+    - [Crafting Table](https://github.com/hammy3502/immersive-mc/wiki/Crafting-Table-Immersive)
+    - [Enchanting Table](https://github.com/hammy3502/immersive-mc/wiki/Enchanting-Table-Immersive)
+    - [Furnace](https://github.com/hammy3502/immersive-mc/wiki/Furnace-Immersive)
+- VR Only Immersives
+    - [Bag (your Inventory!)](https://github.com/hammy3502/immersive-mc/wiki/%5BVR-ONLY%5D-Bag)
+    - [Buttons and Levers](https://github.com/hammy3502/immersive-mc/wiki/%5BVR-ONLY%5D-Buttons-and-Levers)
+    - [Campfire](https://github.com/hammy3502/immersive-mc/wiki/%5BVR-ONLY%5D-Campfire)
+    - [Jukebox](https://github.com/hammy3502/immersive-mc/wiki/%5BVR-ONLY%5D-Jukebox)
+    - [Ranged Grab](https://github.com/hammy3502/immersive-mc/wiki/%5BVR-ONLY%5D-Ranged-Grab)
+    - [Redstone Repeater](https://github.com/hammy3502/immersive-mc/wiki/%5BVR-ONLY%5D-Repeater)
