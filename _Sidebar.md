@@ -1,4 +1,5 @@
 - [Home](https://github.com/hammy3502/immersive-mc/wiki)
+    - [FAQ](https://github.com/hammy3502/immersive-mc/wiki/FAQ)
 - Immersives
     - [Anvil/Smithing Table](https://github.com/hammy3502/immersive-mc/wiki/Anvil-and-Smithing-Table-Immersive)
     - [Brewing Stand](https://github.com/hammy3502/immersive-mc/wiki/Brewing-Immersive)
