@@ -1,0 +1,1 @@
+By taking a piece of armor and placing it on your person, you can equip armor without having to open your inventory!
