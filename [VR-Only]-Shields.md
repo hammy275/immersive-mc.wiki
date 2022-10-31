@@ -17,3 +17,7 @@ Disadvantages:
 ## A Note
 
 VR users can choose to fallback to normal shield behavior by holding the "use"/"right click" key.
+
+## Example by GIF
+
+![](https://github.com/hammy3502/immersive-mc/raw/1.18.x-multiloader/wiki/gif/ImmersiveMC%20Shield%20VR.gif)
