@@ -2,6 +2,8 @@
     - [FAQ](https://github.com/hammy3502/immersive-mc/wiki/FAQ)
 - Immersives
     - [Anvil/Smithing Table [1.16.5+]](https://github.com/hammy3502/immersive-mc/wiki/Anvil-and-Smithing-Table-Immersive)
+    - [Barrel [1.18.2+]](https://github.com/hammy3502/immersive-mc/wiki/Barrel-Immersive)
+    - [Beacon [1.18.2+]](https://github.com/hammy3502/immersive-mc/wiki/Beacon-Immersive)
     - [Brewing Stand [1.16.5+]](https://github.com/hammy3502/immersive-mc/wiki/Brewing-Immersive)
     - [Chest [1.16.5+]](https://github.com/hammy3502/immersive-mc/wiki/Chest-Immersive)
     - [Crafting Table [1.16.5+]](https://github.com/hammy3502/immersive-mc/wiki/Crafting-Table-Immersive)
