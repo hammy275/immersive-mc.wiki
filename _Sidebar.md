@@ -19,7 +19,7 @@
     - [Equipping Armor [1.18.2+]](https://github.com/hammy3502/immersive-mc/wiki/%5BVR-Only%5D-Equipping-Armor)
     - [Hoes/Farming [1.18.2+]](https://github.com/hammy3502/immersive-mc/wiki/%5BVR-Only%5D-Hoes)
     - [Jukebox [1.16.5+]](https://github.com/hammy3502/immersive-mc/wiki/%5BVR-ONLY%5D-Jukebox)
-    - [Petting your Pets](https://github.com/hammy3502/immersive-mc/wiki/%5BVR-Only%5D-Petting-Pets)
+    - [Petting your Pets [1.18.2+]](https://github.com/hammy3502/immersive-mc/wiki/%5BVR-Only%5D-Petting-Pets)
     - [Ranged Grab [1.16.5+]](https://github.com/hammy3502/immersive-mc/wiki/%5BVR-ONLY%5D-Ranged-Grab)
     - [Redstone Repeater [1.16.5+]](https://github.com/hammy3502/immersive-mc/wiki/%5BVR-ONLY%5D-Repeater)
     - [Shields [1.18.2+]](https://github.com/hammy3502/immersive-mc/wiki/%5BVR-Only%5D-Shields)
